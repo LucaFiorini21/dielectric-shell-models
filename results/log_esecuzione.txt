@@ -1,0 +1,15 @@
+==== Es09_ECM_MMT_shell (20-Nov-2026 17:43:01) ====
+Single-shell: scarto relativo max tra formula approssimata ed esatta = 1.1e-03
+
+tipo                           d [um]    D@0.5MHz    D@10MHz     fase@0.5MHz fase@10MHz 
+bead                           6.0       6.00        6.00        -0.000      -0.000     
+cellula vitale                 18.0      17.33       14.61       -0.243      -0.088     
+cellula necrotica              18.0      15.91       14.66       -0.054      -0.084     
+corpo apoptotico               6.0       5.97        4.98        -0.097      -0.200     
+corpo apoptotico permeabile    6.0       5.62        5.01        -0.047      -0.182     
+
+Double-shell, phi = 0.10: eps_mix/eps0 da 1558 a 78, sigma_mix da 0.8572 a 0.9966 S/m
+  verifica bassa frequenza (sfere isolanti): sigma_mix = sig_med(1-phi)/(1+phi/2) = 0.8571 S/m
+  picchi di rilassamento a 1.02 MHz
+
+ESITO: OK (22.3 s)
